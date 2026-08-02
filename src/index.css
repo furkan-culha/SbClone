@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  /* Starbucks Kurumsal Renkleri */
+  --color-sb-green: #006241;
+  --color-sb-light-green: #d4e9e2;
+  --color-sb-house-green: #1e3932;
+  --color-sb-gold: #cba258;
+  --color-sb-warm-white: #f1f8f5;
+
+  /* Font tanımlaması (Opsiyonel) */
+  --font-starbucks: "SoDo Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
