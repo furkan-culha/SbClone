@@ -32,7 +32,7 @@ A modern, high-performance Starbucks web application clone built with React 19, 
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/ualperen41/SbClone.git
+   git clone https://github.com/furkan-culha/SbClone.git
    cd SbClone
    ```
 
