@@ -1,72 +1,89 @@
-# Starbucks Clone - React & Tailwind CSS
+# ☕ Starbucks Clone - React & Tailwind CSS
 
-A modern, high-performance Starbucks web application clone built with React 19, Vite, and Tailwind CSS v4. This project features a seamless user experience, including product exploration, detailed customization, and a comprehensive checkout flow.
+A modern and responsive Starbucks web application clone built with React 19, Vite, and Tailwind CSS v4. The project offers a complete e-commerce experience, including product exploration, detailed customization, shopping cart management, and a checkout flow.
 
 ## 📸 Screenshots
 
-![](./sbclone.gif)
+![Starbucks Clone](./sbclone.gif)
 
 ## 🚀 Features
 
-- **Premium Home Page**: A visually stunning landing page with hero sections and featured product categories.
-- **Dynamic Menu**: Explore the full Starbucks menu with categorized views and smooth animations.
-- **Product Details**: A dedicated detail page for every product allowing for granular customization.
-- **Customization Options**:
-  - **Drinks**: Choose between Tall, Grande, and Venti sizes; select your preferred milk (Oat, Almond, etc.).
-  - **Food**: Adjust quantities or select package sizes for coffee-at-home items.
-- **Shopping Cart**: Real-time cart management with immediate feedback and count updates in the navigation bar.
-- **Checkout Flow**: A realistic checkout experience with form validation and a successful order simulation.
-- **Responsive Design**: Fully optimized for mobile, tablet, and desktop viewports.
-- **Starbucks Aesthetics**: Custom theme implementation using official Starbucks corporate colors and design patterns.
+- **Premium Home Page:** A visually appealing landing page featuring hero sections and highlighted product categories.
+- **Dynamic Menu:** Explore the Starbucks menu through categorized product listings and smooth animations.
+- **Product Details:** Dedicated detail pages for individual products with customization options.
+- **Product Customization:**
+  - **Drinks:** Choose between Tall, Grande, and Venti sizes, and select milk alternatives such as oat or almond milk.
+  - **Food & Coffee:** Adjust product quantities or select package sizes for coffee-at-home products.
+- **Shopping Cart:** Manage cart items in real time, with instant updates to the cart count in the navigation bar.
+- **Checkout Flow:** Complete a checkout experience with form validation and a simulated successful order.
+- **Responsive Design:** Optimized for mobile, tablet, and desktop screens.
+- **Starbucks-Inspired Design:** Custom theme featuring Starbucks-inspired colors and visual elements.
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
 
-- **Frontend**: React 19
-- **Build Tool**: Vite
-- **Styling**: Tailwind CSS v4 (with CSS Variables for custom branding)
-- **Routing**: React Router Dom v7
-- **Icons & Images**: Unsplash API & Custom SVGs
+| Technology | Purpose |
+|---|---|
+| React 19 | Frontend library |
+| Vite | Development and build tool |
+| Tailwind CSS v4 | Styling and responsive design |
+| React Router DOM v7 | Client-side routing |
+| Unsplash API | Image resources |
+| Custom SVGs | Icons and visual elements |
 
 ## 📦 Installation & Setup
 
-1. **Clone the repository:**
+Follow these steps to run the project locally.
 
-   ```bash
-   git clone https://github.com/furkan-culha/SbClone.git
-   cd SbClone
-   ```
+**1. Clone the repository**
 
-2. **Install dependencies:**
+```bash
+git clone https://github.com/furkan-culha/SbClone.git
+cd SbClone
+```
 
-   ```bash
-   npm install
-   ```
+**2. Install dependencies**
 
-3. **Run the development server:**
+```bash
+npm install
+```
 
-   ```bash
-   npm run dev
-   ```
+**3. Start the development server**
 
-4. **Build for production:**
-   ```bash
-   npm run build
-   ```
+```bash
+npm run dev
+```
+
+**4. Build for production**
+
+```bash
+npm run build
+```
 
 ## 🎨 Design System
 
-The project utilizes a custom design system defined in `src/index.css` using Tailwind v4's latest `@theme` features:
+The project uses a custom design system defined in `src/index.css`, leveraging Tailwind CSS v4's `@theme` features.
 
-- `--color-sb-green`: `#006241`
-- `--color-sb-light-green`: `#d4e9e2`
-- `--color-sb-house-green`: `#1e3932`
-- `--color-sb-gold`: `#cba258`
-- `--color-sb-warm-white`: `#f1f8f5`
+### Color Palette
+
+| Variable | Hex Color |
+|---|---|
+| `--color-sb-green` | `#006241` |
+| `--color-sb-light-green` | `#d4e9e2` |
+| `--color-sb-house-green` | `#1e3932` |
+| `--color-sb-gold` | `#cba258` |
+| `--color-sb-warm-white` | `#f1f8f5` |
 
 ## 🤝 Contributing
 
-Contributions are welcome! Feel free to open an issue or submit a pull request.
+Contributions are welcome!
+
+If you have suggestions or improvements, feel free to:
+
+1. Open an issue.
+2. Fork the repository.
+3. Create a new branch.
+4. Submit a pull request.
 
 ---
 
-Built with ❤️ by [ualperen41](https://github.com/ualperen41)
+Built with by [furkan-culha](https://github.com/furkan-culha)
